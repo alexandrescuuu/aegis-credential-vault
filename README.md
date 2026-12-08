@@ -1,10 +1,10 @@
 #  Aegis Credential Vault
 
-![Python](https://shields.io)
-![KDF](https://shields.io)
-![Encryption](https://shields.io)
-![Breach Check](https://shields.io)
-![Tests](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![KDF](https://img.shields.io/badge/KDF-PBKDF2-purple?style=for-the-badge)
+![Encryption](https://img.shields.io/badge/Encryption-AES--256-green?style=for-the-badge)
+![Breach Check](https://img.shields.io/badge/Breach_Check-HIBP-red?style=for-the-badge)
+![Tests](https://img.shields.io/badge/Tests-Passing-brightgreen?style=for-the-badge)
 
 A local-first, zero-knowledge encrypted credential manager and password security auditor engineered in Python. Built with modern memory-hard key derivation, authenticated encryption, Shannon entropy analysis, and privacy-preserving breach detection.
 
